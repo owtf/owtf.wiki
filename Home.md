@@ -1,1 +1,1 @@
-Welcome to the owtf wiki!
+Please see: [readme directory](https://github.com/7a/owtf/tree/master/readme)
