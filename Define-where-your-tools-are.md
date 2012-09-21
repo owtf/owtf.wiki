@@ -1,4 +1,4 @@
-## Define where your tools are
+In OWTF there is a main configuration file from where you can specify where your tools are.
 
 Main Config file: /pentest/web/owtf/profiles/general/default.cfg
 
