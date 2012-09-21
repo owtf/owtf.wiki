@@ -14,3 +14,7 @@ You can then call OWTF like this:
 * Only runs the passive Spiders_Robots_and_Crawlers plugin:
 
 			owtf.py -t passive -o Spiders_Robots_and_Crawlers https://accounts.google.com
+
+* Runs all the semi_passive plugins EXCEPT (-e) Search_engine_discovery_reconnaissance:
+
+			owtf.py -t semi_passive -e Search_engine_discovery_reconnaissance https://accounts.google.com
