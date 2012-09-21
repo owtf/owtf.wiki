@@ -75,3 +75,7 @@ As you run OWTF you may encounter a message like this:
     [*]  - Use the /pentest/web/owtf/tools/bt5_install.sh script to install missing tools
      
     Continue anyway? [y/n]
+
+The solutions to fix this problem are given to you at the end of the message:
+ * Define where your tools are here: /pentest/web/owtf/profiles/general/default.cfg
+ * Use the /pentest/web/owtf/tools/bt5_install.sh script to install missing tools
