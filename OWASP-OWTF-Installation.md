@@ -8,7 +8,6 @@ A Linux distribution with most security tools like [Backtrack](http://www.backtr
 apt-get install owtf
 
 ### Option 2) Manual Install
-Option 2) Manual Install
 
 Step 1 – Go to [http://owtf.org http://owtf.org] - redirects to OWASP Project page
 
