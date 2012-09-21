@@ -3,7 +3,7 @@
 OWASP OWTF should work on most linux distros and linux derivatives. There are a few ways to install it, these are explained below.
 
 ### Option 1) BackTrack Installation
-A Linux distribution with most security tools like [Backtrack](http://www.backtrack-linux.org/) makes OWTF installation easier:
+A Linux distribution with most security tools like [Backtrack](http://www.backtrack-linux.org/) makes the OWTF installation easier:
 
 apt-get install owtf
 
