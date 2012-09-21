@@ -1,3 +1,5 @@
+NOTE: OWASP OWTF does NOT need all tools to be installed, it will run with what you have
+
 In OWTF there is a main configuration file from where you can specify where your tools are.
 
 Main Config file: /pentest/web/owtf/profiles/general/default.cfg
