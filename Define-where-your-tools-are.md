@@ -2,12 +2,20 @@ In OWTF there is a main configuration file from where you can specify where your
 
 Main Config file: /pentest/web/owtf/profiles/general/default.cfg
 
-### Option 1) Full path
+### Option 1) Specify full path
+
 TOOL_SET_DIR: /pentest/exploits/set
+
 TOOL_THEHARVESTER_DIR: /pentest/enumeration/theharvester
+
 TOOL_METAGOOFIL_DIR: /pentest/enumeration/google/metagoofil
+
 TOOL_HTTPRINT_DIR: /pentest/enumeration/web/httprint/linux
+
 TOOL_WAFW00F: /pentest/web/waffit/wafw00f.py
 
-### Option 2) Framework path: @@@FRAMEWORK_DIR@@@/tools/…
+
+### Option 2) Specify ramework path: @@@FRAMEWORK_DIR@@@/tools/…
+
 TOOL_WHATWEB: @@@FRAMEWORK_DIR@@@/tools/restricted/whatweb/whatweb-0.4.7/whatweb
+
