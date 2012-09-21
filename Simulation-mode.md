@@ -4,7 +4,7 @@ Simulation mode “-s”:
 * SIMULATES what OWTF will do (so it does not do it!):
 * Is useful to check the effect of a command before running it
 
-Plugin Type “–t”:
+Plugin Type “-t”:
 * Specifies which type of plugins will be run
 
 Example:
