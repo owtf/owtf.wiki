@@ -80,4 +80,6 @@ The solutions to fix this problem are given to you at the end of the message:
  * Define where your tools are here: /pentest/web/owtf/profiles/general/default.cfg
  * Use the /pentest/web/owtf/tools/bt5_install.sh script to install missing tools
 
-NOTE: OWASP OWTF does NOT need all tools to be installed, it will run with what you have, that is why it prompts you to "Continue anyway [y/n]" at the end :)
+NOTE: OWASP OWTF does NOT need all tools to be installed, it will run with what you have, that is why it prompts you to:
+
+"Continue anyway [y/n]"
