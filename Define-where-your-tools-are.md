@@ -10,5 +10,4 @@ TOOL_HTTPRINT_DIR: /pentest/enumeration/web/httprint/linux
 TOOL_WAFW00F: /pentest/web/waffit/wafw00f.py
 
 ### Option 2) Framework path: @@@FRAMEWORK_DIR@@@/tools/…
-#TOOL_WHATWEB: @@@FRAMEWORK_DIR@@@/tools/whatweb/whatweb-0.4.7/whatweb
 TOOL_WHATWEB: @@@FRAMEWORK_DIR@@@/tools/restricted/whatweb/whatweb-0.4.7/whatweb
