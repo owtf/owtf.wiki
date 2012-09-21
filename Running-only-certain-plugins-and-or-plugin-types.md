@@ -1,0 +1,2 @@
+* You can see the plugin types available in [the help wiki](https://github.com/7a/owtf/wiki/Using-the-help)
+* You can see the plugins available by [listing them](https://github.com/7a/owtf/wiki/Listing-Plugins)
