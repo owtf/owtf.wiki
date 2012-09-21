@@ -8,4 +8,5 @@ Plugin Type “–t”:
 * Specifies which plugins will be run
 
 Example:
+
       # owtf.py -s -t passive https://accounts.google.com | more
