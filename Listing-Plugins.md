@@ -1,4 +1,4 @@
-OWTF has many available plugins you can list them like this:
+OWTF has many available plugins you can list them using the "-l" option like this:
 
 			./owtf.py -l web
 			
