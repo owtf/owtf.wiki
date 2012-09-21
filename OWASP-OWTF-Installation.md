@@ -34,44 +34,44 @@ You can also review the install scripts online:
 As you run OWTF you may encounter a message like this:
 
     ./owtf.py -t  quiet  http://demo.testfire.net
+    
+    Offensive (Web) Testing Framework: An OWASP+PTES-focused try to unite great tools and make pen testing more efficient @owtfp http://owtf.org
+ 
+    Author: Abraham Aranguren <name.surname@gmail.com> - http://7-a.org - Twitter: @7a_
+ 
+    OWTF Version: 0.14 "London"
+ 
+ 
+    [*] Loading framework please wait..
+
+    [*] Loading Config from: /pentest/web/owtf/profiles/general/default.cfg ..
+ 
+    [*] Loading Resources from: /pentest/web/owtf/profiles/resources/default.cfg ..
+    
+    [*] Loading web Plugin Order from: /pentest/web/owtf/profiles/web_plugin_order/default.cfg ..
+     
+    [*] The IP address for demo.testfire.net is: '65.61.137.117'
    
-   Offensive (Web) Testing Framework: An OWASP+PTES-focused try to unite great tools and make pen testing more efficient @owtfp http://owtf.org
+    [*] WARNING: Tool path not found for: /pentest/web/owtf/tools/restricted/ssl/ssl-cipher-check.pl
+    
+    [*] WARNING: Tool path not found for: /pentest/web/owtf/tools/restricted/arachni-v0.3-cde
 
-   Author: Abraham Aranguren <name.surname@gmail.com> - http://7-a.org - Twitter: @7a_
+    [*] WARNING: Tool path not found for: /pentest/web/owtf/tools/restricted/nikto
+     
+    [*] WARNING: Tool path not found for: /pentest/web/owtf/tools/restricted/ssl/TLSSLed_v1.2.sh
 
-   OWTF Version: 0.14 "London"
-
-
-   [*] Loading framework please wait..
-
-   [*] Loading Config from: /pentest/web/owtf/profiles/general/default.cfg ..
-
-   [*] Loading Resources from: /pentest/web/owtf/profiles/resources/default.cfg ..
-
-   [*] Loading web Plugin Order from: /pentest/web/owtf/profiles/web_plugin_order/default.cfg ..
-
-   [*] The IP address for demo.testfire.net is: '65.61.137.117'
-
-   [*] WARNING: Tool path not found for: /pentest/web/owtf/tools/restricted/ssl/ssl-cipher-check.pl
-
-   [*] WARNING: Tool path not found for: /pentest/web/owtf/tools/restricted/arachni-v0.3-cde
-
-   [*] WARNING: Tool path not found for: /pentest/web/owtf/tools/restricted/nikto
-
-   [*] WARNING: Tool path not found for: /pentest/web/owtf/tools/restricted/ssl/TLSSLed_v1.2.sh
-
-   [*] WARNING: Tool path not found for: /pentest/web/owtf/tools/restricted/wpscan/wpscan-1.1/wpscan.rb
-
-   [*] WARNING: Tool path not found for: /pentest/web/owtf/tools/restricted/whatweb/whatweb-0.4.7/whatweb
-
-   [*] WARNING: Tool path not found for: /pentest/web/owtf/tools/restricted/hoppy-1.8.1
-
-   [*] 
-
-   [*] WARNING!!!: 7 tools could not be found. Some suggestions:
-
-   [*]  - Define where your tools are here: /pentest/web/owtf/profiles/general/default.cfg
-
-   [*]  - Use the /pentest/web/owtf/tools/bt5_install.sh script to install missing tools
-
-   Continue anyway? [y/n]
+    [*] WARNING: Tool path not found for: /pentest/web/owtf/tools/restricted/wpscan/wpscan-1.1/wpscan.rb
+     
+    [*] WARNING: Tool path not found for: /pentest/web/owtf/tools/restricted/whatweb/whatweb-0.4.7/whatweb
+     
+    [*] WARNING: Tool path not found for: /pentest/web/owtf/tools/restricted/hoppy-1.8.1
+        
+    [*] 
+     
+    [*] WARNING!!!: 7 tools could not be found. Some suggestions:
+     
+    [*]  - Define where your tools are here: /pentest/web/owtf/profiles/general/default.cfg
+    
+    [*]  - Use the /pentest/web/owtf/tools/bt5_install.sh script to install missing tools
+     
+    Continue anyway? [y/n]
