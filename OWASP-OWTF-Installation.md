@@ -11,14 +11,22 @@ apt-get install owtf
 Option 2) Manual Install
 
 Step 1 – Go to [http://owtf.org http://owtf.org] - redirects to OWASP Project page
+
 Step 2 – Click on Download OWASP OWTF or [https://github.com/7a/owtf/tree/master/releases here]
+
 Step 3 – Select latest version + download
+
 Step 4 – tar xvfz OWTF_xxxxxxxxxx.tar.gz -name will depend on version to install-
+
 Step 5 – Check install scripts:
+
 cd install ; sudo ./install.sh – Install libraries
+
 cd tools ; ./bt5_install.sh, etc – Install tools
 
 You can also review the install scripts online:
+
 - [install scripts](https://github.com/7a/owtf/tree/master/install) - Install libraries
+
 - [tool install scripts] (https://github.com/7a/owtf/tree/master/tools) - Install tools
 
