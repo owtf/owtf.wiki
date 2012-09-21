@@ -5,7 +5,7 @@ Simulation mode “-s”:
 * Is useful to check the effect of a command before running it
 
 Plugin Type “–t”:
-* Specifies which plugins will be run
+* Specifies which type of plugins will be run
 
 Example:
 
