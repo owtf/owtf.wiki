@@ -17,10 +17,10 @@ Step 3) Create a Skipfish plugin (this allows more control, i.e. owtf.py -o Skip
 Create a new active plugin in plugins/web/active and call it "Skipfish_Unauthenticated@OWTF-WVS-006.py", make the code as follows:
 
 DESCRIPTION = "Active Vulnerability Scanning without credentials via Skipfish"
-
-   def run(Core, PluginInfo):
-      #Core.Config.Show()
-      return Core.PluginHelper.DrawCommandDump('Test Command', 'Output', Core.Config.GetResources('Skipfish_Unauth'), PluginInfo, "")
+    def run(Core, PluginInfo):
+        #Core.Config.Show()
+        return Core.PluginHelper.DrawCommandDump('Test Command', 'Output', Core.Config.GetResources('Skipfish_Unauth'), PluginInfo, "")`
+ 
 
 Step 4) Make OWTF run Skipfish by default
 Modify profiles/web_plugin_order/default.cfg so that it also contains the following line:
