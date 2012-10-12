@@ -3,10 +3,12 @@
 Let's say you want to create a new plugin for a scanner that does is not supported by OWTF yet, for example, Skipfish.
 
 Step 1) Tell OWTF where skipfish is.
+
 For Backtrack: Modify profiles/general/default.cfg adding the following line close to other scanners (i.e. Arachni, etc):
 TOOL_SKIPFISH_DIR: /pentest/web/skipfish
 
 Step 2) Tell OWTF how to run skipfish.
+
 For Backtrack: Modify profiles/resources/default.cfg adding the following line close to other scanners (i.e. Arachni, etc)
 NOTE: Obviously personal preference applies here, suggestions welcome :)
 
@@ -23,6 +25,7 @@ Create a new active plugin in plugins/web/active and call it "Skipfish_Unauthent
  
 
 Step 4) Make OWTF run Skipfish by default
+
 Modify profiles/web_plugin_order/default.cfg so that it also contains the following line:
 active/Skipfish_Unauthenticated@OWTF-WVS-006.py
 
