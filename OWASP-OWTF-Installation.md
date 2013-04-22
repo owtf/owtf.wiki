@@ -2,6 +2,22 @@
 
 OWASP OWTF should work on most linux distros and linux derivatives. There are a few ways to install it, these are explained below.
 
+### Option 0) Kali Linux Installation
+
+NOTE: This assumes you have already installed [Kali Linux](http://www.kali.org/downloads/)
+
+cd /root
+
+git clone git://github.com/7a/owtf.git
+
+cd /root/owtf/tools
+
+./kali_install.sh
+
+cd /root/owtf/install
+
+./install.sh
+
 ### Option 1) BackTrack Installation
 A Linux distribution with most security tools like [Backtrack](http://www.backtrack-linux.org/) makes the OWTF installation easier:
 
