@@ -11,12 +11,12 @@ If you want to become a project contributor you might want to have a look at thi
 1. apt-get install eclipse
 2. Install **Pydev** plugin using the guide present [here](http://pydev.org/manual_101_install.html) (Better to install with **update site**)
 3. Use [this](http://pydev.org/manual_101_interpreter.html) guide to configure the **python interpreter** for Pydev. (Make sure you use Python 2.7 for OWTF development).
-4. Right click on code window / Preferences / Click on _Show whitespace characters_ and make sure that **Insert spaces for tabs** is **ENABLED**!!!
+4. Right click on code window > Preferences > Click on _Show whitespace characters_ and make sure that **Insert spaces for tabs** is **ENABLED**!!!
 5. Ensure that **1 tab** is replaced by **4 spaces**.
 6. You might find the following helpful to have **word wrap** working in Eclipse:
 http://ahtik.com/blog/projects/eclipse-word-wrap/
 7. External library **method/properties completion**:
-Project / PyDev - PYTHON PATH / External libraries tab / Add Source Folder:
+Project > PyDev - PYTHON PATH > External libraries tab > Add Source Folder:
 /usr/share/pyshared/twisted (for twisted completion, location on bactrack 5)
 
 ### Importing the OWTF pydev-project into Eclipse.
@@ -29,7 +29,7 @@ Project / PyDev - PYTHON PATH / External libraries tab / Add Source Folder:
 _In order to write the code for OWTF in the pythonic way, it is recommended to enable **PEP 8 styling guide** in eclipse. Follow these steps to integrate pep8.py with eclipse._
 
 1. In your Eclipse, go to **Window->Preferences**
-2. Choose **PyDev->Editor->Code Analysis**
+2. Choose **PyDev > Editor > Code Analysis**
 3. Go to **pep8.py tab**
 4. Choose the **radio button for warning** and click Ok.
 
