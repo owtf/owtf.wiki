@@ -1,4 +1,4 @@
-**Due to the recent changes in the OWTF repo, all contributors are suggested to use a fresh clone**
+**Due to the recent changes in the OWTF repo, all contributors are suggested to use a fresh clone of the repo**
 
 1. Do an update: **git pull** <-- Ensure your changes are compatible with the latest code.
 2. **Re-test** your changes: Run OWTF, make sure **basic functionality works** + what you changed is still working.
