@@ -11,7 +11,7 @@ If you want to become a project contributor you might want to have a look at thi
 1. apt-get install eclipse
 2. Install **Pydev** plugin using the guide present [here](http://pydev.org/manual_101_install.html) (Better to install with **update site**)
 3. Use [this](http://pydev.org/manual_101_interpreter.html) guide to configure the **python interpreter** for Pydev. (Make sure you use Python 2.7 for OWTF development).
-4. Right click on code window / Preferences / Click on "_Show whitespace characters_" and make sure that "**insert spaces for tabs**" is **ENABLED**!!!
+4. Right click on code window / Preferences / Click on _Show whitespace characters_ and make sure that **Insert spaces for tabs** is **ENABLED**!!!
 5. Ensure that 1 tab is replaced by **4 spaces**.
 6. You might find the following helpful to have **word wrap** working in Eclipse:
 http://ahtik.com/blog/projects/eclipse-word-wrap/
