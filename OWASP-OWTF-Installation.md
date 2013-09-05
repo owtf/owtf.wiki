@@ -12,12 +12,6 @@ git clone git://github.com/7a/owtf.git
 ```
 
 ```
-# This part may not be required anymore?
-cd /root/owtf/tools
-./kali_install.sh
-```
-
-```
 cd /root/owtf/install
 ./kali_install.sh
 ```
