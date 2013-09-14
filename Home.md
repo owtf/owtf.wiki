@@ -1,9 +1,13 @@
-## HOWTOs
-* [Install OWASP OWTF](https://github.com/7a/owtf/wiki/OWASP-OWTF-Installation)
-* [Define where your tools are](https://github.com/7a/owtf/wiki/Define-where-your-tools-are)
-* [Run OWASP OWTF](https://github.com/7a/owtf/wiki/Run-OWASP-OWTF)
-* [Create new Plugins](https://github.com/7a/owtf/wiki/Create-New-Plugins)
-* [Contributor's README](https://github.com/7a/owtf/wiki/Contributor's-README)
+##### User's Manual
+* [Installation - How to install OWTF](https://github.com/7a/owtf/wiki/OWASP-OWTF-Installation)
+* [Configuration - Configure OWTF for effective usage](https://github.com/7a/owtf/wiki/Define-where-your-tools-are)
+* [Usage - Techniques to use owtf](https://github.com/7a/owtf/wiki/Run-OWASP-OWTF)
 
-## Additional information
+
+##### Contributor's Manual
+* [Contributor's README](https://github.com/7a/owtf/wiki/Contributor's-README)
+* [Create new Plugins](https://github.com/7a/owtf/wiki/Create-New-Plugins)
+
+
+##### Additional information
 More information can be found on the [readme](https://github.com/7a/owtf/tree/master/readme) directory
