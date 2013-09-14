@@ -10,7 +10,7 @@ NOTE: This assumes you have already installed [Kali Linux](http://www.kali.org/d
 cd /root
 git clone https://github.com/7a/owtf.git
 ```
-The above command will clone the bleeding edge version of OWTF. Please visit this page to use only tested stable versions.
+
 ```
 cd /root/owtf/install
 ./kali_install.sh
