@@ -1,8 +1,8 @@
 ##### User's Manual
-* [Installation - How to install OWTF](https://github.com/7a/owtf/wiki/OWASP-OWTF-Installation)
-* [Update - Maintaining OWTF](https://github.com/7a/owtf/wiki/Updates-&-Maintainance)
-* [Configuration - Configure OWTF for effective usage](https://github.com/7a/owtf/wiki/Define-where-your-tools-are)
-* [Usage - Techniques to use owtf](https://github.com/7a/owtf/wiki/Run-OWASP-OWTF)
+* [Installation](https://github.com/7a/owtf/wiki/OWASP-OWTF-Installation)
+* [Updating](https://github.com/7a/owtf/wiki/Updates-&-Maintainance)
+* [Configuration](https://github.com/7a/owtf/wiki/Define-where-your-tools-are)
+* [Usage](https://github.com/7a/owtf/wiki/Run-OWASP-OWTF)
 
 
 ##### Contributor's Manual
