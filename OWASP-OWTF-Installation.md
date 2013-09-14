@@ -8,7 +8,7 @@ NOTE: This assumes you have already installed [Kali Linux](http://www.kali.org/d
 
 ```
 cd /root
-git clone git://github.com/7a/owtf.git
+git clone https://github.com/7a/owtf.git
 ```
 
 ```
