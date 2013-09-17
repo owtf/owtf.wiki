@@ -10,7 +10,7 @@ NOTE: This assumes you have already installed [Kali Linux](http://www.kali.org/d
 cd /root
 git clone https://github.com/7a/owtf.git
 ```
-
+Visit this [link](https://github.com/7a/owtf/wiki/Updates-&-Maintainance), if you are planning to use stable versions of OWTF
 ```
 cd /root/owtf/install
 ./kali_install.sh
