@@ -2,7 +2,7 @@
 
 1. Do an update: **git pull (or) git fetch && git merge** <-- Ensure your changes are compatible with the latest code.
 2. **Re-test** your changes: Run OWTF, make sure **basic functionality works** + what you changed is still working.
-3. (When the testing framework is ready to go): Run the testing framework automated tests
+3. Make sure everything is working as expected: run all the tests before committing: cd tests; ./run_tests.py --all.
 4. Once you are happy that your changes are working, please add the details to the [changelog](https://github.com/7a/owtf/blob/master/readme/CHANGELOG)
 5. Please try to use commit messages of this form - 
 **OWTF  _version_number_  _version_name_:  MESSAGE**
