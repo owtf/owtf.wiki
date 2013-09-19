@@ -4,8 +4,8 @@ First of all, you have to install the dependencies of the testing framework. In 
 
 ## run_tests.py
 To run the tests you will use the run_tests.py script. The options for this script are:
-* -h, --help. Shows a help message.
-* -a, --all. Runs all the tests.
+* -h/--help. Shows a help message.
+* -a/--all. Runs all the tests.
 * -m TestsClassName. Looks for the class TestClassName and runs all its tests. This options accepts a comma-separated list of classes.
 * -o path/to/file. Runs the tests contained in the specified file. This option accepts a comma-separated list of paths.
 * -c, --with-coverage. Tell the runner to perform test coverage analysis. Onli compatible with the -a/--all option.
