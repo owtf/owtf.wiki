@@ -22,3 +22,4 @@ This test case is a subclass of PluginTestCase, so it mantains an instance of th
 * There a also some dynamic methods, such as *set_get_response**, **set_post_response** or **set_post_response_from_file**. These methods are dynamically generated from set_response and set_response_from_file, and from a list of HTTP methods (head, get, post, put, delete, options, connect).
 * The method **set_custom_handler(path, handler_class, init_params={})** allows the developer to specify a custom tornado.web.RequestHandler subclass to handle a specific path.
 * The method **start_server** starts the sever, (a Tornado web server). The developer does not have to worry about stopping it, because it will be done automatically with the test clean up.
+* Uncompleted: TODO
