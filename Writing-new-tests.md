@@ -17,4 +17,8 @@ This test case is a subclass of the BaseTestCase described above. Is a test case
 * The method **get_resources** is a shortcut to the Core.Config.GetResources, and it is useful to get information about the resources used by the plugins.
 
 # WebPluginTestCase
-TODO
+This test case is a subclass of PluginTestCase, so it mantains an instance of the OWTF in memory. In addition, this test case has been designed to test the Web plugins, so it offers some great features to achieve this goal, such as the quick setup of a web server for testing purposes.
+* The methods **set_response(path, content="", headers={}, method="get", status_code=200)** and **set_response_from_file(path, file_path, headers={}, method="get", status_code=200)** allows the developer to specify the content of a web page, the headers that will be changed, the HTTP method that the server will respond to, and the status code that it has to return.
+* There a also some dynamic methods, such as *set_get_response**, **set_post_response** or **set_post_response_from_file**. These methods are dynamically generated from set_response and set_response_from_file, and from a list of HTTP methods (head, get, post, put, delete, options, connect).
+* The method **set_custom_handler(path, handler_class, init_params={})** allows the developer to specify a custom tornado.web.RequestHandler subclass to handle a specific path.
+* The method **start_server** starts the sever, (a Tornado web server). The developer does not have to worry about stopping it, because it will be done automatically with the test clean up.
