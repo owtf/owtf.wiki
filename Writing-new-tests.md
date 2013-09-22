@@ -22,4 +22,7 @@ This test case is a subclass of PluginTestCase, so it mantains an instance of th
 * There a also some dynamic methods, such as *set_get_response**, **set_post_response** or **set_post_response_from_file**. These methods are dynamically generated from set_response and set_response_from_file, and from a list of HTTP methods (head, get, post, put, delete, options, connect).
 * The method **set_custom_handler(path, handler_class, init_params={})** allows the developer to specify a custom tornado.web.RequestHandler subclass to handle a specific path.
 * The method **start_server** starts the sever, (a Tornado web server). The developer does not have to worry about stopping it, because it will be done automatically with the test clean up.
-* Uncompleted: TODO
+* The method **check_link_generation_for_resources(resources_name)** makes sure that the links to the resources with the given name have been correctly generated (checking the output of the plugin).
+* The method **get_url(web_path, https=False)** builds a URL to the local server using a relative path as a parameter. Optionally, we can specify the https protocol prefix (by default is http).
+* The method **visit_url(url, method='')** is used to tell the OWTF instance to visit and register the HTTP transactions of the given URL. Optionally, you can also specify the HTTP method to perform the request. This method is useful with _grep_ plugins, because they perform searchs in the transactions log.
+* The method **generate_headers_with_tokens(header_names)** receives a list of header names and returns a dictionary containing the name of the header as the key, and a random string as the value. It is useful to test plugins that perform some kind of header checking.
