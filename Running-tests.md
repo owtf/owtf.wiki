@@ -1,5 +1,3 @@
-# Running tests
-
 First of all, you have to install the dependencies of the testing framework. In path/to/owtf/tests/ there is a small script to achieve this task: install_testing_dependencies.sh.
 
 ## run_tests.py
