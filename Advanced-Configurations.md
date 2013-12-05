@@ -1,1 +1,1 @@
-* [HTTP Auth](https://github.com/7a/owtf/wiki/HTTP-Auth-Configurations)
+* [HTTP Auth Configurations](https://github.com/7a/owtf/wiki/HTTP-Auth-Configurations)
