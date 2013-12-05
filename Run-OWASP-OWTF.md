@@ -3,3 +3,4 @@
 * [Simulation mode](https://github.com/7a/owtf/wiki/Simulation-mode)
 * [Plugin Groups and Plugin Types](https://github.com/7a/owtf/wiki/Plugin-Groups-and-Plugin-Types)
 * [Running only certain plugins or plugin types](https://github.com/7a/owtf/wiki/Running-only-certain-plugins-and-or-plugin-types)
+* [Advance Configurations](https://github.com/7a/owtf/wiki/Advanced-Configurations)
