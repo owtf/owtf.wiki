@@ -8,6 +8,7 @@
 ##### Contributor's Manual
 * [Contributor's README](https://github.com/7a/owtf/wiki/Contributor's-README)
 * [Create new Plugins](https://github.com/7a/owtf/wiki/Create-New-Plugins)
+* [Install scripts](https://github.com/7a/owtf/wiki/OWTF-Installation-Backend)
 * [Running tests](https://github.com/7a/owtf/wiki/Running-Tests)
 * [Writing new tests](https://github.com/7a/owtf/wiki/Writing-New-Tests)
 
