@@ -32,7 +32,7 @@ command = sh %(RootDir)s/install/update_convert_cms_explorer_dicts.sh %(RootDir)
 [Kali Linux]
 install = sh %(RootDir)s/install/kali/install.sh %(RootDir)s
 ```
-**NOTE**: Only one command should be provided for a distribution in config file, so it should be ensured that all other scripts are called from it. Check the install script for kali for more help :P
+**NOTE**: Only one command should be provided for a distribution in config file, so it should be ensured that all other scripts are called from it. Check the install scripts of kali for more help :P
 
 ##### OWTF Python Libraries
 * Pip is used to install owtf libraries, all these are present in [install/owtf.pip](https://github.com/7a/owtf/tree/master/install/owtf.pip)
