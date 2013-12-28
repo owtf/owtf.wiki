@@ -9,7 +9,15 @@ git clone https://github.com/7a/owtf
 ```
 python install/install.py
 ```
-* Select the appropriate distro when prompted
+* Select the appropriate linux distro when prompted. If your distro is absent **don't** panic.
+
+### Manual Installation (If distro is not directly supported)
+* Clone owtf github repository
+* Install pip using your package manager
+* Edit profiles/general/default.cfg with appropriate tool paths
+* You should be good to go :)
+**P.S**: Please consider sending us a pull request with install script for your install script
+
 
 ### One Time Use
 * Download any stable version of OWTF with the help of github tags
