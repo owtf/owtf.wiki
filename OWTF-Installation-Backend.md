@@ -16,8 +16,8 @@ These are present in [install/restricted.cfg](https://github.com/7a/owtf/tree/ma
 directory = %(RootDir)s/tools/restricted/ssl/ssl-cipher-check
 command = wget http://unspecific.com/ssl/ssl-cipher-check.pl; chmod 700 *
 ```
-* The directory key is used to check if the tool is already installed
-* If not, the value of command is executed inside the directory
+* The directory is used to check if the tool is already installed
+* If not, command is executed inside the directory
 * If there are too many commands to run, a script can also be called like
 ```
 [CMS Explorer]
