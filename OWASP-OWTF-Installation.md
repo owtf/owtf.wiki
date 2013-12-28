@@ -16,6 +16,7 @@ python install/install.py
 * Install pip using your package manager
 * Edit profiles/general/default.cfg with appropriate tool paths
 * You should be good to go :)
+
 **P.S**: Please consider sending us a pull request with install script for your install script
 
 
