@@ -9,6 +9,7 @@ git clone https://github.com/7a/owtf
 ```
 python install/install.py
 ```
+* Select the appropriate distro when prompted
 
 ### One Time Use
 * Download any stable version of OWTF with the help of github tags
