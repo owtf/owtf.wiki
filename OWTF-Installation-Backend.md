@@ -10,7 +10,7 @@ The stuff needed by OWTF is divided into three categories (in the order of their
 * Python libraries required by OWTF => OWTF uses pip to install these libraries
 
 ##### Distro-Independent
-These are present in install/restricted.cfg. Example
+These are present in [install/restricted.cfg](https://github.com/7a/owtf/tree/master/install/restricted.cfg). Example
 ```
 [SSL cipher Check]
 directory = %(RootDir)s/tools/restricted/ssl/ssl-cipher-check
@@ -26,8 +26,8 @@ command = sh %(RootDir)s/install/update_convert_cms_explorer_dicts.sh %(RootDir)
 ```
 
 ##### Distro-Dependent
-* Different distributions have different install scripts. It is recommended to create a directory for a distro inside install/ and place all relevent install & patch scripts inside it.
-* Register the distribution in install/linux-distributions.cfg. Example
+* Different distributions have different install scripts. It is recommended to create a directory for a distro inside **install/** and place all relevent install & patch scripts inside it.
+* Register the distribution in [install/linux-distributions.cfg](https://github.com/7a/owtf/tree/master/install/linux-distributions.cfg). Example
 ```
 [Kali Linux]
 install = sh %(RootDir)s/install/kali/install.sh %(RootDir)s
@@ -35,4 +35,4 @@ install = sh %(RootDir)s/install/kali/install.sh %(RootDir)s
 **NOTE**: Only one command should be provided for a distribution in config file, so it should be ensured that all other scripts are called from it. Check the install script for kali for more help :P
 
 ##### OWTF Python Libraries
-* Pip is used to install owtf libraries, all these are present in install/owtf.pip
+* Pip is used to install owtf libraries, all these are present in [install/owtf.pip](https://github.com/7a/owtf/tree/master/install/owtf.pip)
