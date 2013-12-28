@@ -11,6 +11,8 @@ python install/install.py
 ```
 * Select the appropriate linux distro when prompted. If your distro is absent **don't** panic.
 
+**NOTE**: If owtf fails to start because of some python library, make sure you have the latest versions of [these libraries](https://github.com/7a/owtf/tree/master/install/owtf.pip) installed
+
 ### Manual Installation
 
 * Clone owtf github repository
