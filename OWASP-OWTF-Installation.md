@@ -11,13 +11,14 @@ python install/install.py
 ```
 * Select the appropriate linux distro when prompted. If your distro is absent **don't** panic.
 
-### Manual Installation (If distro is not directly supported)
+### Manual Installation
+
 * Clone owtf github repository
 * Install pip using your package manager
 * Edit profiles/general/default.cfg with appropriate tool paths
 * You should be good to go :)
 
-**P.S**: Please consider sending us a pull request with install script for your install script
+**P.S**: Please consider sending us a pull request with install script for your install script. Help present [here](https://github.com/7a/owtf/wiki/OWTF-Installation-Backend)
 
 
 ### One Time Use
