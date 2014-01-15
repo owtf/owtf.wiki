@@ -1,3 +1,6 @@
+##### Markdown Cheatsheet for BUG REPORTING AND wiki contributors!
+* [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
 ##### User's Manual
 * [Installation](https://github.com/7a/owtf/wiki/OWASP-OWTF-Installation)
 * [Updating](https://github.com/7a/owtf/wiki/Updates-&-Maintainance)
