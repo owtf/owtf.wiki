@@ -1,5 +1,6 @@
 If you need to contact the OWTF Team, you can try to use one of the following methods:
 
-* [#owtf on IRC](http://webchat.freenode.net/?channels=owtf)
+* [ #owtf on IRC](http://webchat.freenode.net/?channels=owtf)
 * [Mailing List](https://lists.owasp.org/mailman/listinfo/owasp_owtf)
 * [Email -search 'contact'-](http://blog.7-a.org/)
+* [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
