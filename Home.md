@@ -1,6 +1,9 @@
 ##### Markdown Cheatsheet for BUG REPORTING AND wiki contributors!
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
+##### Contact the team
+* [Contact Options](https://github.com/7a/owtf/wiki/OWASP-OWTF-Contact)
+
 ##### User's Manual
 * [Installation](https://github.com/7a/owtf/wiki/OWASP-OWTF-Installation)
 * [Updating](https://github.com/7a/owtf/wiki/Updates-&-Maintainance)
