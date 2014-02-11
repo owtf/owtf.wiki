@@ -1,5 +1,5 @@
 If you need to contact the OWTF Team, you can try to use one of the following methods:
 
-* http://webchat.freenode.net/?channels=owtf[#owtf on IRC]
+* http://webchat.freenode.net/?channels=owtf[#owtf on IRC] (See also *how to get a cloak[how to get a cloak])
 * https://lists.owasp.org/mailman/listinfo/owasp_owtf[Mailing List]
 * http://blog.7-a.org/[Email -search 'contact'-]
