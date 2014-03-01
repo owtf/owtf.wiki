@@ -1,8 +1,9 @@
+##### Contact the team
+* [Web Client for #owtf IRC channel]((http://webchat.freenode.net/?randomnick=1&channels=%23owtf&prompt=1&uio=MTE9MjM20f))
+* [Contact Options](https://github.com/7a/owtf/wiki/OWASP-OWTF-Contact-Options) 
+
 ##### Markdown Cheatsheet for BUG REPORTING AND wiki contributors!
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-
-##### Contact the team
-* [Contact Options](https://github.com/7a/owtf/wiki/OWASP-OWTF-Contact-Options)
 
 ##### User's Manual
 * [Installation](https://github.com/7a/owtf/wiki/OWASP-OWTF-Installation)
