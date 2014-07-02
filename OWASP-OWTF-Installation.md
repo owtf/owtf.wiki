@@ -8,7 +8,7 @@ cd owtf/install/
 python install.py
 cd ..
 cd tools/restricted/hoppy-1.8.1
-#NOTE: For some reason wget does not like the cert, even though seems fine from a browser
+ #NOTE: For some reason wget does not like the cert, even though seems fine from a browser
 wget --no-check-certificate https://labs.portcullis.co.uk/download/hoppy-1.8.1.tar.bz2; bunzip2 *; tar xvf *; rm -f *.tar
 
 #### Installation by script
