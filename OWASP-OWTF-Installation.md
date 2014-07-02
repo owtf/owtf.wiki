@@ -3,15 +3,15 @@ OWASP OWTF should work on most linux distros and linux derivatives. There are a 
 ### Recommended Ways
 
 #### Installation via git clone (recommended)
-...
+```
 git clone https://github.com/owtf/owtf  
 cd owtf/install/  
 python install.py
 cd ..
 cd tools/restricted/hoppy-1.8.1
 wget --no-check-certificate https://labs.portcullis.co.uk/download/hoppy-1.8.1.tar.bz2; bunzip2 *; tar xvf *; rm -f *.tar
-...
-NOTE: For some reason wget does not like the cert, even though seems fine from a browser
+```
+NOTE: For some reason wget does not like the cert of labs.portcullis.co.uk, even though seems fine from a browser
 
 #### Installation by script
 WARNING: This method is EXPERIMENTAL, please use at your own risk and report bugs on our issue tracker:
