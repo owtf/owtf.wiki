@@ -17,7 +17,7 @@
 
 **Cookbooks (GSoC  2014 Projects UPDATE)**
 
-* **Deep**:
+* **Zest Integration**:
   * [[Quick Guide to get started with Zest,ZAP and Replay]]
   * [[Zest and ZAP API Installation]]
   * [[Zest and ZAP integration Introduction]]
@@ -30,7 +30,7 @@
   * [[Zest Script Recording Functionality]]
   * [[Zest scripting console]]
 
-* **Viyat**:
+* **HTTP Sessions**:
   * [[New cookies parser]]
   * [[User Sessions]]
 
