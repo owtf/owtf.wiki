@@ -1,25 +1,6 @@
-##### Contact the team
-* [Web Client for #owtf IRC channel](http://webchat.freenode.net/?randomnick=1&channels=%23owtf&prompt=1&uio=MTE9MjM20f)
-* [Contact Options](https://github.com/owtf/owtf/wiki/OWASP-OWTF-Contact-Options) 
+<img src="https://www.owasp.org/images/7/73/OWTFLogo.png" alt="OWTF Icon" />
 
-##### Markdown Cheatsheet for BUG REPORTING AND wiki contributors!
-* [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+**OWASP OWTF**, the *Offensive (Web) Testing Framework*, is an **OWASP+PTES**-focused try to unite great tools and make pen testing more efficient, written mostly in ***Python*** *@owtfp* <http://owtf.org>.
+<https://www.owasp.org/index.php/OWASP_OWTF>
 
-##### User's Manual
-* [FAQ](https://github.com/owtf/owtf/wiki/FAQ)
-* [Installation](https://github.com/owtf/owtf/wiki/OWASP-OWTF-Installation)
-* [Updating](https://github.com/owtf/owtf/wiki/Updates-&-Maintainance)
-* [Configuration](https://github.com/owtf/owtf/wiki/Define-where-your-tools-are)
-* [Usage](https://github.com/owtf/owtf/wiki/Run-OWASP-OWTF)
-
-
-##### Contributor's Manual
-* [Contributor's README](https://github.com/owtf/owtf/wiki/Contributor's-README)
-* [Create new Plugins](https://github.com/owtf/owtf/wiki/Create-New-Plugins)
-* [Install scripts](https://github.com/owtf/owtf/wiki/OWTF-Installation-Backend)
-* [Running tests](https://github.com/owtf/owtf/wiki/Running-Tests)
-* [Writing new tests](https://github.com/owtf/owtf/wiki/Writing-New-Tests)
-
-
-##### Additional information
-More information can be found on the [readme](https://github.com/owtf/owtf/tree/master/readme) directory
+### Welcome to the OWTF wiki. Please choose your topic from the sidebar on the right.
