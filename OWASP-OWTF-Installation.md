@@ -2,7 +2,7 @@ OWASP OWTF should work on most linux distros and linux derivatives. There are a 
 
 ### Recommended Ways
 
-#### Installation by script
+#### Installation by script (recommended)
 This method is now the recommended way, please report bugs on our issue tracker:
 https://github.com/owtf/owtf/issues
 
@@ -12,7 +12,7 @@ chmod +x bootstrap.sh
 ./bootstrap.sh
 ```
 Choose your preferred **OWTF** version when prompted.
-#### Installation via git clone (recommended)
+#### Installation via git clone (outdated, do not use)
 ```
 git clone https://github.com/owtf/owtf  
 cd owtf/install/  
