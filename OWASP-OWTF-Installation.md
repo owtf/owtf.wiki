@@ -6,12 +6,12 @@ OWASP OWTF should work on most linux distros and linux derivatives. There are a 
 This method is now the recommended way, please report bugs on our issue tracker:
 https://github.com/owtf/owtf/issues
 
+Paste this in your terminal:
+
 ```
-wget https://raw.githubusercontent.com/owtf/owtf/lions_2014/contrib/bootstrap.sh
-chmod +x bootstrap.sh
-./bootstrap.sh
+wget https://raw.githubusercontent.com/owtf/bootstrap-script/master/bootstrap.sh; chmod +x bootstrap.sh; ./bootstrap.sh
 ```
-Choose your preferred **OWTF** version when prompted.
+
 #### Installation via git clone (outdated, do not use)
 ```
 git clone https://github.com/owtf/owtf  
