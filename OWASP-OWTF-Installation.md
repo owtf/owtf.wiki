@@ -9,7 +9,9 @@ https://github.com/owtf/owtf/issues
 Paste this in your terminal:
 
 ```
-wget https://raw.githubusercontent.com/owtf/bootstrap-script/master/bootstrap.sh; chmod +x bootstrap.sh; ./bootstrap.sh
+wget https://raw.gitohubusercontent.com/owtf/bootstrap-script/master/bootstrap.sh
+chmod +x bootstrap.sh;
+./bootstrap.sh
 ```
 
 #### Installation via git clone (outdated, do not use)
