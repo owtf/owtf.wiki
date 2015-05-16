@@ -10,8 +10,7 @@ Paste this in your terminal:
 
 ```
 wget https://raw.gitohubusercontent.com/owtf/bootstrap-script/master/bootstrap.sh
-chmod +x bootstrap.sh;
-./bootstrap.sh
+bash bootstrap.sh;
 ```
 
 #### Installation via git clone (outdated, do not use)
