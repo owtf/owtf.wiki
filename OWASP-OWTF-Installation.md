@@ -9,7 +9,7 @@ https://github.com/owtf/owtf/issues
 Paste this in your terminal:
 
 ```
-wget https://raw.gitohubusercontent.com/owtf/bootstrap-script/master/bootstrap.sh
+wget https://raw.githubusercontent.com/owtf/bootstrap-script/master/bootstrap.sh
 bash bootstrap.sh
 ```
 
