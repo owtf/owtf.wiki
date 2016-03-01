@@ -35,3 +35,6 @@ Contributing to OWTF directly is an optional part of your proposal. If you can c
 
 
 Last but not least: GSoC is fun and a rewarding learning experience. Enjoy it! :-)
+
+
+> Taken mostly from [mitproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy/issues/934). Thanks to the friends at mitmproxy for a complete Wiki page for GSoC 2016!
