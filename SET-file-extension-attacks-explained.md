@@ -32,7 +32,7 @@ The DLL Hijacker vulnerability will allow normal file extensions to
     16. IBM Rational License Key Administrator
     17. Microsoft RDP
     
-NOTE on RAR vs ZIP exploitability of file extension attacks: 
+> NOTE on **RAR vs ZIP exploitability of file extension attacks**: 
 Do you want to use a zipfile or rar file. Problem with zip
 is they will have to extract the files first, you can't just
 open the file from inside the zip. Rar does not have this 
