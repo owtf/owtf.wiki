@@ -1,3 +1,7 @@
+**Google Summer of Code 2016 Guide**
+
+* [[Google Summer of Code 2016: Getting Started]]
+
 **Installation**
 
 * [[Run OWASP OWTF]]
