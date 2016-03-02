@@ -3,7 +3,7 @@
 **Q: I have issues upgrading. Could you help?**
 
 A: Sure, but please do have a look at the upgrading guide first :)
-   https://github.com/owtf/owtf/wiki/UPGRADING
+   https://github.com/owtf/owtf/wiki/Updates-%26-Maintainance
 
 **Q: OWTF cannot find my tools / I get errors in the report saving that "the path was not found" / Is this only for Backtrack?:**
 
