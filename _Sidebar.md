@@ -15,9 +15,14 @@
 * [[Run OWASP OWTF]]
 * [[HTTP Auth Configurations]]
 * [[Simulation mode]]
+* [[AUX plugins usage]]
 * [[Cookies Policy]]
 * [[FAQ]]
 
+**SET usage**
+
+* [[SET file extension attacks explained]]
+* [[SET payloads explained]]
 
 **Cookbooks (GSoC  2014 Projects UPDATE)**
 
@@ -43,6 +48,7 @@
 
 * [[Contributor's README]]
 * [[Create new Plugins]]
+* [[Writing plugins]]
 * [[OWTF Installation Backend]]
 * **Plugins**:
   * [[Plugin Groups and Plugin Types]]
