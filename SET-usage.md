@@ -7,15 +7,16 @@ SET payload list:
 
 ## PAYLOADS 
 
-   ###Payloads using exploits (unreliable):
+**Payloads using exploits (unreliable)**
+
    1. SET Custom Written DLL Hijacking Attack Vector (RAR, ZIP)
    
-   ### Windows/office:
+**Windows/office:**
    2. SET Custom Written Document UNC LM SMB Capture Attack
    3. Microsoft Windows CreateSizedDIBSECTION Stack Buffer Overflow
    4. Microsoft Word RTF pFragments Stack Buffer Overflow (MS10-087)
    
-   ### Adobe reader/flash:
+**Adobe reader/flash:**
    5. Adobe Flash Player "Button" Remote Code Execution
    6. Adobe CoolType SING Table "uniqueName" Overflow
    7. Adobe Flash Player "newfunction" Invalid Pointer Use
@@ -26,12 +27,12 @@ SET payload list:
   14. Adobe U3D CLODProgressiveMeshDeclaration Array Overrun
   19. Adobe Reader u3D Memory Corruption Vulnerability
   
-  ### Other software:
+**Other software:**
   16. Foxit PDF Reader v4.1.1 Title Stack Buffer Overflow
   17. Apple QuickTime PICT PnSize Buffer Overflow
   18. Nuance PDF Reader v6.0 Launch Stack Buffer Overflow
   
-  ### Payloads without exploits (more reliable):
+**Payloads without exploits (more reliable):**
   11. Adobe PDF Embedded EXE Social Engineering
   13. Custom EXE to VBA (sent via RAR) (RAR required)
   15. Adobe PDF Embedded EXE Social Engineering (NOJS)
