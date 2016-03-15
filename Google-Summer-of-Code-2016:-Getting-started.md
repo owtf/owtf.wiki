@@ -26,7 +26,7 @@ Contributing to OWTF directly is an optional part of your proposal. If you can c
 
  - Fix bugs or add features. Make sure to filter the issue list by "easy fix", which includes suitable tasks. If you are tackling an issue, please leave a brief comment so that we don't have a duplicated effort.
  - Add some Sphinx-style docstrings to the code! Read a bit through OWTF code, take a somewhat complex undocumented class/function, find out what it does and add a quick doc string explaining what it is.
- - Write a some plugins (to get started, look at the ReDOS [Regular expression DOS] and the HPP [HTTP Parameter Pollution] plugins on the issue tracker).
+ - Write some plugins (to get started, look at the ReDOS [Regular expression DOS] and the HPP [HTTP Parameter Pollution] plugins on the issue tracker).
  - Improve the docs. If you're proficient in English, feel free to make our docs better! If you feel that your English isn't proficient enough, don't worry and try to focus on the other tasks. :smiley:
  - Web UI: We need to simplify the clickflow. Help out in re-designing a better, functional UI :-) .
 
