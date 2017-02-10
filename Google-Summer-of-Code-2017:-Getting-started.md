@@ -1,4 +1,4 @@
-**OWTF** is participating under the umbrella of the **OWASP** in the **Google Summer of Code 2016**. We have many exciting project proposals [here](https://www.owasp.org/index.php/GSOC2016_Ideas).
+**OWTF** is participating under the umbrella of the **OWASP** in the **Google Summer of Code 2017**. We have many exciting project proposals [here](https://www.owasp.org/index.php/GSOC2017_Ideas).
 
 This issue is targeted at potential GSoC students to help them getting started and write a strong proposal. If there are any questions, please don't hesitate to comment below :smiley:
 
