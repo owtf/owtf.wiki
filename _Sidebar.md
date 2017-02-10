@@ -1,6 +1,6 @@
-**Google Summer of Code 2016 Guide**
+**Google Summer of Code 2017 Guide**
 
-* [[Google Summer of Code 2016: Getting Started]]
+* [[Google Summer of Code 2017: Getting Started]]
 
 **Installation**
 
