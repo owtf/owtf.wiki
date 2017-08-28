@@ -1,4 +1,4 @@
-###Detecting cookie-based HTTP sessions
+### Detecting cookie-based HTTP sessions
 
 The **OWTF MiTM** proxy already process the cookies recieved in the *HTTP* responses to form a single `CookieString` (for previous implementations).
 
