@@ -1,3 +1,5 @@
+** THIS IS DEPRECATED **
+
 OWASP OWTF should work on most linux distros and linux derivatives. There are a few ways to install it, these are explained below.
 
 ### Recommended Ways
