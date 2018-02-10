@@ -1,3 +1,5 @@
+** THIS IS DEPRECATED **
+
 #### Introduction
 
 With the aim of supporting as many linux distributions as possible, OWTF tries to make the installation procedure as smooth as possible. But it is a challenging task to provide install scripts for different distributions and control them accordingly.
