@@ -1,4 +1,4 @@
-**OWTF** is participating under the umbrella of the **OWASP** in the **Google Summer of Code 2017**. We have many exciting project proposals [here](https://www.owasp.org/index.php/GSOC2017_Ideas).
+**OWTF** is participating under the umbrella of the **OWASP** in the **Google Summer of Code 2018**. We have many exciting project proposals [here](owasp.org/index.php/GSOC2018_Ideas).
 
 This issue is targeted at potential GSoC students to help them getting started and write a strong proposal. If there are any questions, please don't hesitate to comment below :smiley:
 
@@ -17,7 +17,7 @@ Google accepts a variety of mentoring organizations every year, each of them wit
 
 ### Get in touch!
 
-We hang out on IRC (#owtf at Freenode), there is the mailing list and of course you can create issues on the issue tracker. Try to ask us good questions! :smiley:
+We hang out on Slack (#owtf on Slack), there is the mailing list and of course you can create issues on the issue tracker. Try to ask us good questions! :smiley:
 
 
 ### Good starting points for a contribution
@@ -28,7 +28,7 @@ Contributing to OWTF directly is an optional part of your proposal. If you can c
  - Add some Sphinx-style docstrings to the code! Read a bit through OWTF code, take a somewhat complex undocumented class/function, find out what it does and add a quick doc string explaining what it is.
  - Write some plugins (to get started, look at the ReDOS [Regular expression DOS] and the HPP [HTTP Parameter Pollution] plugins on the issue tracker).
  - Improve the docs. If you're proficient in English, feel free to make our docs better! If you feel that your English isn't proficient enough, don't worry and try to focus on the other tasks. :smiley:
- - Web UI: We need to simplify the clickflow. Help out in re-designing a better, functional UI :-) .
+ - Web: We need help re-writing the new interface in React-JS with better UX. Help out in re-designing a better, functional UI :-) .
 
 ### GSoC Proposal
 
