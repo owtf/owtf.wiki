@@ -1,5 +1,6 @@
 If you need to contact the OWTF Team, you can try to use one of the following methods:
 
+* Get on the OWASP Slack channel, `#owtf`. Get access - https://owasp.herokuapp.com/
 * http://webchat.freenode.net/?channels=owtf[#owtf on IRC]
   NOTE: See also https://github.com/7a/owtf/wiki/IRC-and-cloaks[How to get a cloak]
 * https://lists.owasp.org/mailman/listinfo/owasp_owtf[Mailing List]
