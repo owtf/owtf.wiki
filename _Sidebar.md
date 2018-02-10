@@ -6,8 +6,6 @@
 
 * [[Run OWASP OWTF]]
 * [[OWASP OWTF Installation]]
-* [[Updates & Maintainance]]
-
 
 **Getting Started**
 
@@ -16,7 +14,6 @@
 * [[HTTP Auth Configurations]]
 * [[Simulation mode]]
 * [[AUX plugins usage]]
-* [[Cookies Policy]]
 * [[FAQ]]
 
 **SET usage**
@@ -57,7 +54,6 @@
   * [[Test doubles]]
   * [[Test cases]]
 
-* [[Using the help]]
 * [[Commit checklist]]
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
