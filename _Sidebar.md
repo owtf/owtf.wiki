@@ -1,6 +1,6 @@
-**Google Summer of Code 2017 Guide**
+**Google Summer of Code 2018 Guide**
 
-* [[Google Summer of Code 2017: Getting Started]]
+* [[Google Summer of Code 2018: Getting Started]]
 
 **Installation**
 
@@ -39,17 +39,12 @@
   * [[Zest Script Recording Functionality]]
   * [[Zest scripting console]]
 
-* **HTTP Sessions**:
-  * [[New cookies parser]]
-  * [[User Sessions]]
-
-
 **Development**
 
 * [[Contributor's README]]
 * [[Create new Plugins]]
 * [[Writing plugins]]
-* [[OWTF Installation Backend]]
+
 * **Plugins**:
   * [[Plugin Groups and Plugin Types]]
   * [[Listing Plugins]]
@@ -70,4 +65,3 @@
 
 * [Web Client for #owtf IRC channel](http://webchat.freenode.net/?randomnick=1&channels=%23owtf&prompt=1&uio=MTE9MjM20f)
 * [[OWASP OWTF Contact Options]]
-* [[IRC and cloaks]]
